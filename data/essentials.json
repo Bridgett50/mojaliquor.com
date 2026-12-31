@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "reviewedAt": "2026-10-14",
+  "status": "DISPLAY_REQUEST_ONLY",
+  "checkoutEnabled": false,
+  "automaticRequestEnabled": false,
+  "legalBasis": "Mississippi Administrative Code Title 35, Part II, Chapter 23, sections 100-105; Miss. Code Ann. section 67-1-51.",
+  "notice": "No product, price, stock, checkout, delivery, or shipping destination is promised. Each exact item must be reviewed before sale.",
+  "shipping": {
+    "status": "BLOCKED",
+    "domesticEnabled": false,
+    "internationalEnabled": false,
+    "allowedCountryCodes": [],
+    "destinationWildcardAllowed": false
+  },
+  "categories": [
+    {
+      "id": "wine-glasses",
+      "name": "Qualifying wine glasses",
+      "qualification": "Glassware made and marketed primarily for wine, including plastic stemware commonly used for wine. Other cups and general barware are excluded.",
+      "fulfillment": "PICKUP_REVIEW_ONLY",
+      "ask": "I’d like to ask about qualifying wine glasses. Please confirm the exact item, price, stock, tax, and pickup or shipping eligibility before preparing any request."
+    },
+    {
+      "id": "corkscrews",
+      "name": "Corkscrews",
+      "qualification": "Products whose retail identity and function is a corkscrew. General tool kits, standalone bottle openers, and unreviewed multi-tools are excluded.",
+      "fulfillment": "PICKUP_REVIEW_ONLY",
+      "ask": "I’d like to ask about corkscrews. Please confirm the exact item, price, stock, tax, and pickup or shipping eligibility before preparing any request."
+    },
+    {
+      "id": "sealed-soft-drinks",
+      "name": "Sealed soft drinks",
+      "qualification": "Original commercially sealed and unopened containers only. Fountain drinks are excluded.",
+      "fulfillment": "PICKUP_REVIEW_ONLY",
+      "ask": "I’d like to ask about sealed soft drinks. Please confirm the exact product, size, price, stock, tax, and pickup or shipping eligibility before preparing any request."
+    },
+    {
+      "id": "sealed-juices",
+      "name": "Sealed fruit or vegetable juices",
+      "qualification": "Fresh, frozen, or concentrated nonalcoholic juice in an original commercially sealed and unopened container.",
+      "fulfillment": "PICKUP_REVIEW_ONLY",
+      "ask": "I’d like to ask about sealed fruit or vegetable juices. Please confirm the exact product, size, price, stock, tax, and pickup or shipping eligibility before preparing any request."
+    },
+    {
+      "id": "sealed-liquid-mixers",
+      "name": "Sealed liquid cocktail mixers",
+      "qualification": "Nonalcoholic liquid beverages commonly used to dilute or enhance an alcoholic drink or cocktail, in original sealed packaging.",
+      "fulfillment": "PICKUP_REVIEW_ONLY",
+      "ask": "I’d like to ask about sealed liquid cocktail mixers. Please confirm the exact product, size, price, stock, tax, and pickup or shipping eligibility before preparing any request."
+    },
+    {
+      "id": "purpose-made-dry-mixers",
+      "name": "Purpose-made dry cocktail mixers",
+      "qualification": "Dry products specifically produced and marketed for mixing with alcoholic beverages, including margarita salt.",
+      "fulfillment": "PICKUP_REVIEW_ONLY",
+      "ask": "I’d like to ask about purpose-made dry cocktail mixers or margarita salt. Please confirm the exact product, size, price, stock, tax, and pickup or shipping eligibility before preparing any request."
+    },
+    {
+      "id": "sealed-ice-five-pound-minimum",
+      "name": "Sealed bagged ice, 5 lb or more",
+      "qualification": "Commercially bagged ice in an original sealed and unopened bag containing at least five pounds. Pickup review only.",
+      "fulfillment": "PICKUP_ONLY",
+      "ask": "I’d like to ask about sealed bagged ice of at least five pounds. Please confirm the exact bag size, price, stock, tax, and pickup eligibility before preparing any request."
+    }
+  ]
+}
