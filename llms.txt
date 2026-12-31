@@ -1,0 +1,50 @@
+# Mo’ja Liquor
+
+Mo’ja Liquor LLC is an ABC-approved Mississippi wholesaler and package store in Grenada, Mississippi. Walk-in retail is coming soon; the opening date will be announced on the website. Wholesale ordering is available to Mississippi ABC permit holders.
+
+- Legal name: Moja Liquor LLC
+- Public name: Mo’ja Liquor
+- Mississippi ABC permit: 046457
+- Wholesale approved: October 6, 2026
+- TTB basic permit: MS-P-21359
+- Address: 1169 S Dr. Martin Luther King Jr. Blvd., Suite 1, Grenada, Mississippi
+- Store hours: Monday–Saturday, 10 a.m.–10 p.m. Central. Closed Sunday and Christmas Day. Walk-in retail is coming soon. Our opening date will be announced here. These hours are not a statement that the store is open today.
+- General contact: hello@mojaliquor.com
+- Wholesale contact: wholesale@mojaliquor.com
+- Website: https://mojaliquor.com
+- Full description: https://mojaliquor.com/llms-full.txt
+- Security contact: https://mojaliquor.com/.well-known/security.txt
+
+## What this business does
+
+Mo’ja sells wine and spirits wholesale to permit-holding retailers, including bars, restaurants, and stores, and will open a walk-in package store on a date to be announced. Wholesale is quote-first. The same published terms apply to every buyer. Mo’ja does not offer inducements, rebates, free goods, or gifts to licensees. There is no single-bottle checkout and no automatic fulfillment.
+
+## How to order wholesale
+
+Read the full steps at https://mojaliquor.com/wholesale-ordering.
+
+1. Create an account at https://mojaliquor.com/signin and claim the business ABC permit.
+2. Mo’ja staff verify the purchasing contact, permit, eligibility, and required documents.
+3. A verified buyer opens the wholesale case catalog, adds whole cases from the current Square catalog, and submits an order request.
+4. Staff review that request and prepare a quote. Payment uses the existing quote review. Nothing is fulfilled or charged automatically.
+5. A buyer may save a standing weekly, biweekly, or monthly case list. Each occurrence still waits for staff approval.
+6. A reorder suggestion can be drafted from that account’s own approved orders. Staff approve it before the buyer can see it, and it is not an order until the buyer submits it.
+
+Case prices are shown only to verified buyer accounts. They are not published on public pages.
+
+## Retail
+
+Retail bottle prices and stock stay off until the owner turns on the retail opening switch. Purchases are for adults 21 and older. The website asks for a birth date on entry and remembers a 21+ confirmation in that browser. Identification is checked again at pickup or delivery.
+
+## Public pages
+
+- https://mojaliquor.com/
+- https://mojaliquor.com/shop
+- https://mojaliquor.com/wholesale
+- https://mojaliquor.com/wholesale-ordering
+- https://mojaliquor.com/celebrations
+- https://mojaliquor.com/about
+- https://mojaliquor.com/visit
+- https://mojaliquor.com/policies
+- https://mojaliquor.com/privacy
+- https://mojaliquor.com/llms-full.txt

@@ -1,0 +1,96 @@
+# Mo’ja Liquor — full public description
+
+Mo’ja Liquor LLC welcomes wholesale case orders from Mississippi ABC permit holders, including bars, restaurants, and stores. Walk-in retail in Grenada is coming soon. Our opening date will be announced here. Wholesale stays quote-first: staff review every order request and prepare a quote before anything is fulfilled or charged. The same published terms apply to every buyer. Mo’ja does not offer inducements, rebates, free goods, or gifts to licensees.
+
+This file is the long public description for people and for AI crawlers. It does not list case prices, customer records, or private account data. The short index is https://mojaliquor.com/llms.txt.
+
+## Identity
+
+- Legal name: Moja Liquor LLC
+- Public name: Mo’ja Liquor
+- Owner: Bridget Sander
+- Mississippi ABC permit: 046457
+- Wholesale approved: October 6, 2026
+- TTB basic permit: MS-P-21359
+- Address: 1169 S Dr. Martin Luther King Jr. Blvd., Suite 1, Grenada, Mississippi
+- Website: https://mojaliquor.com
+- General contact: hello@mojaliquor.com
+- Wholesale contact: wholesale@mojaliquor.com
+- Celebration planning: celebrations@mojaliquor.com
+- Security reports: mailto:hello@mojaliquor.com and https://mojaliquor.com/.well-known/security.txt
+
+## Wholesale ordering for Mississippi permit holders
+
+1. Create an account and claim the permit. Open an account and claim the Mississippi ABC permit for the business you buy for. A directory listing does not grant purchasing access.
+2. Staff verify the buyer. Mo’ja staff verify the purchasing contact, the permit, buyer eligibility, and required documents. Case prices stay hidden until that review is finished.
+3. Add whole cases. A verified buyer opens the wholesale case catalog and adds whole cases from the current Square catalog. Public pages do not list those prices.
+4. Submit an order request. The cart becomes an order request. Staff review it and prepare a quote. Payment follows that quote. Nothing is fulfilled or charged automatically, and there is no single-bottle wholesale checkout.
+5. Standing orders stay reviewed. A buyer may save a standing weekly, biweekly, or monthly case list. Each occurrence still waits for staff approval before it becomes an order request.
+6. Reorder suggestions stay on that account. A reorder suggestion can be drafted only from that account’s own approved orders. Staff approve it before the buyer can see it. It is not an order until the buyer submits it.
+
+- Address: 1169 S Dr. Martin Luther King Jr. Blvd., Suite 1, Grenada, Mississippi.
+- Mississippi ABC permit 046457. TTB basic permit MS-P-21359.
+- Store hours: Monday–Saturday, 10 a.m.–10 p.m. Central. Closed Sunday and Christmas Day. Walk-in retail is coming soon. Our opening date will be announced here. These hours are not a statement that the store is open today.
+- Purchases are for adults 21 and older. The website asks for a birth date on entry and remembers a 21+ confirmation in that browser. Identification is checked again at pickup or delivery.
+- Fulfillment, including pickup or any delivery, is confirmed with each quote. The public permit text does not by itself authorize delivery.
+- Business questions: wholesale@mojaliquor.com. General questions: hello@mojaliquor.com.
+
+Case prices are shown only to verified buyer accounts. They are not published on public pages, in this file, or in search metadata.
+
+## What Mo’ja will not do from this website alone
+
+- Mo’ja does not fulfill or charge an order automatically.
+- Mo’ja does not publish a single-bottle wholesale checkout.
+- Mo’ja does not offer inducements, rebates, free goods, or gifts to licensees.
+- A public page, a directory listing, or an account does not by itself approve a sale, a price, stock, delivery, or a contract.
+- Delivery to a permitted retailer is confirmed only with the quote. The printed ABC permit does not contain a delivery authorization, and the TTB “deliver” wording covers interstate or foreign commerce rather than in-state delivery.
+
+## Retail opening
+
+Walk-in retail is coming soon; the opening date will be announced on the website. Retail bottle prices and stock stay off until the owner turns on that retail opening switch. Store hours are Monday–Saturday, 10 a.m.–10 p.m. Central, closed Sunday and Christmas Day. Those hours do not mean the store is open today.
+
+Purchases are for adults 21 and older. The website asks for a birth date on entry and remembers a 21+ confirmation in that browser. Identification is checked again at pickup or delivery.
+
+## Questions
+
+### Who can order wholesale from Mo’ja?
+
+Wholesale case ordering is for Mississippi ABC permit holders, including bars, restaurants, and stores. Create an account, claim the business permit, and wait for Mo’ja staff to verify the purchasing contact, the permit, eligibility, and required documents. A directory listing does not grant purchasing access.
+
+### How does a wholesale order get placed?
+
+A verified buyer adds whole cases and submits an order request. Staff review it and prepare a quote. The same published terms apply to every buyer. Nothing is fulfilled or charged automatically, and there is no single-bottle wholesale checkout.
+
+### Are wholesale case prices published on the website?
+
+No. Case prices are shown only to verified buyer accounts and come from the current Square catalog. Public pages do not list case prices.
+
+### Where is Mo’ja, and what are the hours?
+
+Mo’ja Liquor is at 1169 S Dr. Martin Luther King Jr. Blvd., Suite 1, Grenada, Mississippi. Walk-in retail is coming soon. Our opening date will be announced here. Store hours are Monday through Saturday, 10 a.m. to 10 p.m. Central, closed Sunday and Christmas Day. Those hours are not a statement that the store is open today.
+
+### Which permits does Mo’ja hold?
+
+Mississippi ABC permit 046457 and TTB basic permit MS-P-21359. Wholesale inquiries can be sent to wholesale@mojaliquor.com. General questions go to hello@mojaliquor.com.
+
+## Social profiles
+
+- https://www.facebook.com/mojaliquor/
+- https://www.instagram.com/mojaliquor/
+- https://x.com/mojaliquor
+- https://www.youtube.com/@mojaliquor
+- https://www.tiktok.com/@mojaliquor
+
+## Public pages
+
+- https://mojaliquor.com/
+- https://mojaliquor.com/wholesale
+- https://mojaliquor.com/wholesale-ordering
+- https://mojaliquor.com/shop
+- https://mojaliquor.com/celebrations
+- https://mojaliquor.com/about
+- https://mojaliquor.com/visit
+- https://mojaliquor.com/policies
+- https://mojaliquor.com/privacy
+- https://mojaliquor.com/llms.txt
+- https://mojaliquor.com/sitemap.xml
