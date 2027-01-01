@@ -275,3 +275,11 @@ button,input,select,textarea{font:inherit}a{color:inherit}button,a,input,select,
 .wholesale-terms{max-width:56rem;margin:2rem auto;padding:1.25rem;border:1px solid var(--line,#d8d1c7);border-radius:1rem;background:var(--paper,#fff)}
 .wholesale-terms dl{display:grid;gap:.75rem}.wholesale-terms dl div{padding:.75rem;background:#f7f4ef;border-radius:.65rem}.wholesale-terms dt{font-weight:700}.wholesale-terms dd{margin:.25rem 0 0}.wholesale-note,.wholesale-editor-note{color:#655f56;font-size:.9rem}
 .wholesale-editor-grid{display:grid;gap:.85rem}.wholesale-editor-grid fieldset{display:grid;gap:.5rem;border:1px solid #ddd3c7;border-radius:.7rem}.wholesale-editor-actions{display:flex;gap:.65rem;flex-wrap:wrap}.wholesale-editor-actions button{min-width:9rem}
+
+/* Scroll fix (Jan 1, 2027): the age gate must be a fixed overlay that scrolls
+   internally on small screens, so every control stays reachable while the
+   page behind it is scroll-locked. Appended last so it wins over the
+   extracted bundle rules. */
+.age-gate{position:fixed;inset:0;z-index:200;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;min-height:0}
+.age-gate[hidden]{display:none!important}
+.age-gate-card{margin:auto}
