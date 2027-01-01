@@ -283,3 +283,13 @@ button,input,select,textarea{font:inherit}a{color:inherit}button,a,input,select,
 .age-gate{position:fixed;inset:0;z-index:200;overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;min-height:0}
 .age-gate[hidden]{display:none!important}
 .age-gate-card{margin:auto}
+
+/* Band and social-icon fix (Jan 1, 2027): the opening-status band added by the
+   static build had no styles at all, so its text ran edge to edge; it now uses
+   the site's own band treatment (same pattern as .home-store-note). The shop
+   status line gets the note treatment. Footer social links now carry brand
+   icons, as the original site did, sized for the 46px circles. */
+.opening-status{padding:16px clamp(18px,4vw,72px);border-block:1px solid var(--rule);background:var(--cream);color:var(--navy);text-align:center}
+.opening-status p{margin:3px auto;font-size:15px;line-height:1.5;max-width:1120px;overflow-wrap:anywhere}
+.opening-status-line{font-size:15px;line-height:1.5;color:#665a49;text-align:center;max-width:720px;margin:0 auto 18px}
+.footer-social a svg{width:20px;height:20px;display:block;fill:currentColor}
